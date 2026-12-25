@@ -168,6 +168,13 @@ skills:
 
 # Awards.
 awards:
+  - title: TSUBAME Support Program for Young and Female Users
+    url: 'https://researchmap.jp/yuki-mikiya/research_projects/55514015?lang=en'
+    date: '2026-11-01'
+    awarder: Institute of Science Tokyo
+    icon: hero/cpu-chip
+    summary: |
+      Principal Investigator, "Quantitative Analysis of CCP Propaganda via Censorship-Corrected Domestic LLMs: A Hybrid BERT-LLM Pipeline Approach" (Nov 2026 – Mar 2027).
   - title: Visiting Fellowship
     url: 'https://www.harvard-yenching.org/'
     date: '2026-08-01'

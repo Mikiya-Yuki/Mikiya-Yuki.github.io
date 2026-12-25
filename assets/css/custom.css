@@ -244,6 +244,11 @@ footer {
   }
 }
 
+/* Keep the Talks heading and expanded link targets inside narrow screens. */
+.page-body:has(> .flex article.md\:grid) {
+  padding-inline: 1.5rem;
+}
+
 /* The date/title/summary list is a list, not a card - drop the card chrome. */
 .blox-collection article.md\:grid > .group,
 .blox-collection article.md\:grid > .group:hover {

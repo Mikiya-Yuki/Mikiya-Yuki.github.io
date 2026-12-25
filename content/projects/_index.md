@@ -18,6 +18,7 @@ sections:
 
         How authoritarian regimes build and maintain legitimacy through the texts they publish. This strand combines archival work with quantitative text analysis and large language models.
 
+        * [Mending the Holes Left by Censorship: Omission, Distortion, and External References in China-Origin Large Language Models](/publications/mending-the-holes-left-by-censorship/)
         * A Quantitative Analysis of the Chinese Communist Party's Official Ideology under Xi Jinping
         * Credibility for Legitimacy? How China Coordinated Its Narratives
         * Bureaucratic Incentives in Authoritarian Diplomacy? Observations from China's "Wolf Warrior" Diplomats
@@ -39,6 +40,9 @@ sections:
     content:
       title: "Grants & Funding"
       text: |
+        **[Quantitative Analysis of CCP Propaganda via Censorship-Corrected Domestic LLMs: A Hybrid BERT-LLM Pipeline Approach](https://researchmap.jp/yuki-mikiya/research_projects/55514015?lang=en)**
+        Principal Investigator · TSUBAME Support Program for Young and Female Users, Institute of Science Tokyo · *Nov 2026 – Mar 2027*
+
         **Information Manipulation under Authoritarian Regimes: Analyzing Chinese Propaganda with Large Language Models**
         Principal Investigator · TSUBAME Support Program for Young and Female Users, Institute of Science Tokyo · *Jul 2025 – Jun 2026*
 
